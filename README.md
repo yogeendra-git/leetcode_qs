@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/yogeendra-git/leetcode_qs/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/yogeendra-git/leetcode_qs/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/yogeendra-git/leetcode_qs/tree/master/0091-decode-ways) |
+| [0096-unique-binary-search-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yogeendra-git/leetcode_qs/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/yogeendra-git/leetcode_qs/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/yogeendra-git/leetcode_qs/tree/master/0338-counting-bits) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/yogeendra-git/leetcode_qs/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/yogeendra-git/leetcode_qs/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/yogeendra-git/leetcode_qs/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/yogeendra-git/leetcode_qs/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/yogeendra-git/leetcode_qs/tree/master/0231-power-of-two) |
@@ -662,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0101-symmetric-tree) |
@@ -678,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0098-validate-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -686,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0101-symmetric-tree) |
