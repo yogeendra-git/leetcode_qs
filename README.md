@@ -605,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/yogeendra-git/leetcode_qs/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/yogeendra-git/leetcode_qs/tree/master/0225-implement-stack-using-queues) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0682-baseball-game](https://github.com/yogeendra-git/leetcode_qs/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/yogeendra-git/leetcode_qs/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/yogeendra-git/leetcode_qs/tree/master/0856-score-of-parentheses) |
@@ -675,6 +676,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/yogeendra-git/leetcode_qs/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/yogeendra-git/leetcode_qs/tree/master/0404-sum-of-left-leaves) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -727,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/yogeendra-git/leetcode_qs/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/yogeendra-git/leetcode_qs/tree/master/0404-sum-of-left-leaves) |
 | [0565-array-nesting](https://github.com/yogeendra-git/leetcode_qs/tree/master/0565-array-nesting) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0617-merge-two-binary-trees) |
 | [0841-keys-and-rooms](https://github.com/yogeendra-git/leetcode_qs/tree/master/0841-keys-and-rooms) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/2331-evaluate-boolean-binary-tree) |
