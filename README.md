@@ -683,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/yogeendra-git/leetcode_qs/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0965-univalued-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0965-univalued-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Search Tree
 |  |
@@ -711,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/yogeendra-git/leetcode_qs/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0965-univalued-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0965-univalued-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Data Stream
 |  |
@@ -735,6 +737,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0590-n-ary-tree-postorder-traversal](https://github.com/yogeendra-git/leetcode_qs/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0617-merge-two-binary-trees) |
 | [0841-keys-and-rooms](https://github.com/yogeendra-git/leetcode_qs/tree/master/0841-keys-and-rooms) |
+| [0965-univalued-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0965-univalued-binary-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -747,6 +750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/yogeendra-git/leetcode_qs/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/yogeendra-git/leetcode_qs/tree/master/0617-merge-two-binary-trees) |
 | [0841-keys-and-rooms](https://github.com/yogeendra-git/leetcode_qs/tree/master/0841-keys-and-rooms) |
+| [0965-univalued-binary-tree](https://github.com/yogeendra-git/leetcode_qs/tree/master/0965-univalued-binary-tree) |
 ## Graph Theory
 |  |
 | ------- |
