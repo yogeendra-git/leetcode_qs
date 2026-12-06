@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/yogeendra-git/leetcode_qs/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/yogeendra-git/leetcode_qs/tree/master/0485-max-consecutive-ones) |
 | [0495-teemo-attacking](https://github.com/yogeendra-git/leetcode_qs/tree/master/0495-teemo-attacking) |
+| [0500-keyboard-row](https://github.com/yogeendra-git/leetcode_qs/tree/master/0500-keyboard-row) |
 | [0518-coin-change-ii](https://github.com/yogeendra-git/leetcode_qs/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/0540-single-element-in-a-sorted-array) |
 | [0561-array-partition](https://github.com/yogeendra-git/leetcode_qs/tree/master/0561-array-partition) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/yogeendra-git/leetcode_qs/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/yogeendra-git/leetcode_qs/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/yogeendra-git/leetcode_qs/tree/master/0434-number-of-segments-in-a-string) |
+| [0500-keyboard-row](https://github.com/yogeendra-git/leetcode_qs/tree/master/0500-keyboard-row) |
 | [0520-detect-capital](https://github.com/yogeendra-git/leetcode_qs/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/yogeendra-git/leetcode_qs/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0551-student-attendance-record-i](https://github.com/yogeendra-git/leetcode_qs/tree/master/0551-student-attendance-record-i) |
@@ -481,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/yogeendra-git/leetcode_qs/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0500-keyboard-row](https://github.com/yogeendra-git/leetcode_qs/tree/master/0500-keyboard-row) |
 | [0575-distribute-candies](https://github.com/yogeendra-git/leetcode_qs/tree/master/0575-distribute-candies) |
 | [0705-design-hashset](https://github.com/yogeendra-git/leetcode_qs/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/yogeendra-git/leetcode_qs/tree/master/0771-jewels-and-stones) |
