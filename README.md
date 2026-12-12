@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/yogeendra-git/leetcode_qs/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3663-find-the-least-frequent-digit](https://github.com/yogeendra-git/leetcode_qs/tree/master/3663-find-the-least-frequent-digit) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yogeendra-git/leetcode_qs/tree/master/3875-construct-uniform-parity-array-i) |
+| [3945-digit-frequency-score](https://github.com/yogeendra-git/leetcode_qs/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
 | ------- |
@@ -509,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2716-minimize-string-length](https://github.com/yogeendra-git/leetcode_qs/tree/master/2716-minimize-string-length) |
 | [3663-find-the-least-frequent-digit](https://github.com/yogeendra-git/leetcode_qs/tree/master/3663-find-the-least-frequent-digit) |
 | [3668-restore-finishing-order](https://github.com/yogeendra-git/leetcode_qs/tree/master/3668-restore-finishing-order) |
+| [3945-digit-frequency-score](https://github.com/yogeendra-git/leetcode_qs/tree/master/3945-digit-frequency-score) |
 ## Divide and Conquer
 |  |
 | ------- |
