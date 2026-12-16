@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/yogeendra-git/leetcode_qs/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3663-find-the-least-frequent-digit](https://github.com/yogeendra-git/leetcode_qs/tree/master/3663-find-the-least-frequent-digit) |
 | [3668-restore-finishing-order](https://github.com/yogeendra-git/leetcode_qs/tree/master/3668-restore-finishing-order) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yogeendra-git/leetcode_qs/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/yogeendra-git/leetcode_qs/tree/master/3895-count-digit-appearances) |
 | [3925-concatenate-array-with-reverse](https://github.com/yogeendra-git/leetcode_qs/tree/master/3925-concatenate-array-with-reverse) |
@@ -353,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/yogeendra-git/leetcode_qs/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/yogeendra-git/leetcode_qs/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/yogeendra-git/leetcode_qs/tree/master/3498-reverse-degree-of-a-string) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/yogeendra-git/leetcode_qs/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
@@ -578,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-two-out-of-three](https://github.com/yogeendra-git/leetcode_qs/tree/master/2032-two-out-of-three) |
 | [2206-divide-array-into-equal-pairs](https://github.com/yogeendra-git/leetcode_qs/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/yogeendra-git/leetcode_qs/tree/master/2351-first-letter-to-appear-twice) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Matrix
 |  |
 | ------- |
