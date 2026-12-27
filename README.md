@@ -354,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/yogeendra-git/leetcode_qs/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3663-find-the-least-frequent-digit](https://github.com/yogeendra-git/leetcode_qs/tree/master/3663-find-the-least-frequent-digit) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yogeendra-git/leetcode_qs/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/yogeendra-git/leetcode_qs/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/yogeendra-git/leetcode_qs/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/yogeendra-git/leetcode_qs/tree/master/3945-digit-frequency-score) |
 ## Simulation
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/yogeendra-git/leetcode_qs/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/yogeendra-git/leetcode_qs/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/yogeendra-git/leetcode_qs/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/yogeendra-git/leetcode_qs/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/yogeendra-git/leetcode_qs/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
@@ -482,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/yogeendra-git/leetcode_qs/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/yogeendra-git/leetcode_qs/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yogeendra-git/leetcode_qs/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/yogeendra-git/leetcode_qs/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
